@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Modul 13 - Daftar Buku</title>
+</head>
+<body>
+
+    <h1>Rancangan Daftar Buku</h1>
+
+    <p>Masuk sebagai Pembaca Uji (pembaca)</p>
+
+    <button type="button">Keluar</button>
+
+    <hr>
+
+    <form method="GET" action="#">
+        <p>
+            <label for="cari">Cari judul:</label>
+            <input
+                type="text"
+                id="cari"
+                name="cari"
+                value="Laravel"
+                maxlength="100"
+            >
+        </p>
+
+        <p>
+            <label for="kategori_id">Kategori:</label>
+            <select id="kategori_id" name="kategori_id">
+                <option value="">Semua</option>
+                <option value="1">Pemrograman</option>
+            </select>
+        </p>
+
+        <button type="button">Terapkan</button>
+    </form>
+
+    <hr>
+
+    <h2>Hasil Pencarian Buku</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Kode</th>
+                <th>Judul</th>
+                <th>Kategori</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>BK002</td>
+                <td>Belajar Laravel</td>
+                <td>Pemrograman</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
